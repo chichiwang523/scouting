@@ -1,0 +1,2 @@
+# scouting
+test scouting agent
